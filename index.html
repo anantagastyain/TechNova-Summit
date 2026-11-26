@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Metadata Section -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechNova Summit - Learn Modern HTML">
+    <title>TechNova Summit</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <header id="home">
+        <h1>TechNova Summit</h1>
+        <p><strong>Learn Modern HTML using Semantic Elements.</strong></p>
+    </header>
+
+    <!-- Navigation Section -->
+    <nav>
+        <a href="#home">Home</a> |
+        <a href="#sessions">Sessions</a> |
+        <a href="#register">Register</a> |
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <!-- Welcome Section -->
+    <main>
+
+        <section>
+            <h2>Welcome to TechNova</h2>
+
+            <p>
+                Modern HTML helps browsers, search engines and screen
+                readers understand your webpages better.
+            </p>
+
+            <img src="students.jpg"
+                 alt="Students attending TechNova Summit"
+                 width="300">
+        </section>
+
+        <!-- Upcoming Sessions Section -->
+        <section id="sessions">
+            <h2>Upcoming Sessions</h2>
+
+            <ul>
+                <li>HTML5 Basics</li>
+                <li>Semantic Layout</li>
+                <li>Forms &amp; Accessibility</li>
+            </ul>
+        </section>
+
+        <!-- Quick Facts Section -->
+        <section>
+            <h2>Quick Facts</h2>
+
+            <table border="1">
+
+                <thead>
+                    <tr>
+                        <th>Topic</th>
+                        <th>Duration</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <tr>
+                        <td>HTML Fundamentals</td>
+                        <td>2 Hours</td>
+                    </tr>
+
+                    <tr>
+                        <td>Semantic HTML</td>
+                        <td>1.5 Hours</td>
+                    </tr>
+
+                    <tr>
+                        <td>Forms</td>
+                        <td>2 Hours</td>
+                    </tr>
+                </tbody>
+
+            </table>
+        </section>
+
+        <!-- Registration Form Section -->
+        <section id="register">
+            <h2>Register</h2>
+
+            <form action="#" method="post">
+
+                <!-- Name Input -->
+                <label for="name">Name</label><br>
+                <input type="text" id="name" name="name"
+                       placeholder="Enter your name" required>
+                <br><br>
+
+                <!-- Email Input -->
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email"
+                       placeholder="Enter your email" required>
+                <br><br>
+
+                <!-- Role Selection -->
+                <label>Role</label><br>
+
+                <input type="radio" id="student" name="role"
+                       value="Student" required>
+                <label for="student">Student</label>
+                <br>
+
+                <input type="radio" id="professional" name="role"
+                       value="Professional">
+                <label for="professional">Professional</label>
+                <br><br>
+
+                <!-- Workshop Selection -->
+                <label for="workshop">Workshop</label><br>
+
+                <select id="workshop" name="workshop" required>
+                    <option value="HTML">HTML</option>
+                    <option value="Semantic Layout">Semantic Layout</option>
+                    <option value="Forms">Forms</option>
+                </select>
+
+                <br><br>
+
+                <!-- Message Section -->
+                <label for="message">Message</label><br>
+
+                <textarea id="message" name="message"
+                          rows="4" cols="30"
+                          placeholder="Write your message"></textarea>
+
+                <br><br>
+
+                <!-- Submit Button -->
+                <button type="submit">Register</button>
+
+            </form>
+        </section>
+
+        <!-- Did You Know Section -->
+        <aside>
+            <h2>Did You Know?</h2>
+
+            <p>
+                <strong>HTML</strong> stands for
+                <em>HyperText Markup Language.</em>
+            </p>
+        </aside>
+
+    </main>
+
+    <!-- Footer Section -->
+    <footer id="contact">
+        <p>&copy; 2026 TechNova Summit</p>
+        <p>info@technova.com</p>
+    </footer>
+
+</body>
+</html>
